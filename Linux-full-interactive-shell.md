@@ -1,7 +1,7 @@
 # Description
 
 When you get a reverse shell in _netcat_ could be useful to have a fully interactive shell in order to get a priv esc. 
-However, get a fully interactive shell is pretty simple and this guide shows you how you can get it.
+However, upgrade a shell to a fully interactive is pretty simple and this guide shows you how you can get it.
 This method requires python on the victim machine. 
 ### Your machine
 - execute /bin/bash on your terminal just to be sure to have a clear shell
