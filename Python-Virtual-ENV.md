@@ -1,4 +1,4 @@
-To start python virtual env: 
+To start python2 virtual env: 
 
 `virtualenv venv`
 
