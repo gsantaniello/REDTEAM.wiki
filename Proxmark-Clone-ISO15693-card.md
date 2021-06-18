@@ -6,6 +6,6 @@
 * Install requirements following there two guide: [installation](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/md/Installation_Instructions/Linux-Installation-Instructions.md) and [compilation](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/md/Use_of_Proxmark/0_Compilation-Instructions.md)
 
 ### Usage
-* Open repo directory in proxmark3/client folder to execute ./proxmark
+* Open repo directory in proxmark3/client folder to execute ./proxmark /dev/ttyACM0
 * `hf search`
 * `hf 15 csetuid -u 'UID badge card'`
