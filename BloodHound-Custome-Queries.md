@@ -1,0 +1,1 @@
+Here is possible to find some interesting bloodhound custome queries [link](https://github.com/hausec/Bloodhound-Custom-Queries)
